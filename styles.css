@@ -200,6 +200,7 @@ ul {
     position: relative;
     z-index: 10;
     padding-top: 80px;
+    padding-bottom: 15vh; /* Sobe o texto no mobile para revelar mais a imagem */
 }
 
 .hero h1 {
@@ -543,6 +544,10 @@ ul {
 @media (min-width: 768px) {
     .hero {
         background-attachment: fixed;
+    }
+
+    .hero-content {
+        padding-bottom: 0; /* Centraliza normalmente no desktop */
     }
 
     .hero h1 { 
