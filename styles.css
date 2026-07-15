@@ -183,7 +183,8 @@ ul {
     background-image: url('banner.webp');
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    /* Alterado para scroll para evitar bug no iOS/Mobile onde a imagem some */
+    background-attachment: scroll;
 }
 
 .hero-overlay {
@@ -540,6 +541,10 @@ ul {
 
 /* Desktop Media Queries */
 @media (min-width: 768px) {
+    .hero {
+        background-attachment: fixed;
+    }
+
     .hero h1 { 
         font-size: 4.2rem; 
         line-height: 1.1;
